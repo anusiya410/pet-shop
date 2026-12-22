@@ -1,0 +1,6 @@
+{
+  "name": "Meadow & Hound",
+  "description": "Independent neighborhood pet shop, small-batch nutrition pantry, and gentle grooming studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

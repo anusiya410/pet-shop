@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, Cambria, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Soft Pastel Palette */
+  --color-cream: #FDF8F2;
+  --color-cream-deep: #F6EDE2;
+  --color-peach: #FCE8DC;
+  --color-peach-border: #EFD2C1;
+  --color-peach-ink: #8C472D;
+  --color-lavender: #EDE7F6;
+  --color-lavender-border: #D9CFE8;
+  --color-lavender-ink: #544075;
+  --color-mint: #E2F1EA;
+  --color-mint-border: #C5DFD3;
+  --color-mint-ink: #245746;
+
+  /* Structural Neutrals & Accent */
+  --color-surface: #FFFFFF;
+  --color-ink: #242029;
+  --color-ink-muted: #5E5766;
+  --color-border-soft: #E8DFD5;
+  --color-primary: #2E5E4E;
+  --color-primary-hover: #23493C;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-ink);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button, a, input, select, textarea {
+    outline-color: var(--color-primary);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
